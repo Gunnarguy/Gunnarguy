@@ -48,6 +48,9 @@ Everything here is built and shipped solo.
 </p>
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="150" align="center" valign="top">
 <a href="https://gunnarguy.me/projects/openmanual/"><img src="assets/openmanual-icon.png" width="120" height="120" alt="OpenManual app icon"></a>
@@ -74,8 +77,8 @@ Everything here is built and shipped solo.
 <h3 align="center"><a href="https://gunnarguy.me/projects/openresponses/">OpenResponses</a></h3>
 <p align="center"><sub>iPhone, iPad and Mac &nbsp;·&nbsp; on the App Store since January 2026</sub></p>
 <p>An iPhone, iPad and Mac app built around the OpenAI Responses API.  Native computer use and MCP connectors, passed App Review on the first try.  Version 3.2 adds a switch to turn off the web page previews under answers.  3.1 added GPT-6.2, came to the Mac as a native app, and works outside the chat, with Shortcuts, Siri and the share sheet, and those are OpenResponses Pro, a one-time $4.99 purchase.  Everything that was already in the app stays free, including 3.0's Settings search and Connectors, 2.9's tool steps that say what the assistant is doing, and 2.8's Python that runs on the phone.</p>
+<p align="center"><a href="https://apps.apple.com/app/apple-store/id6757338355?pt=127101782&ct=GitHub_Profile&mt=8"><img src="assets/download-on-the-app-store.svg" alt="Download OpenResponses on the App Store" height="36"></a></p>
 <p align="center">
-<a href="https://apps.apple.com/app/apple-store/id6757338355?pt=127101782&ct=GitHub_Profile&mt=8">App Store</a> &nbsp;·&nbsp;
 <a href="https://github.com/Gunnarguy/OpenResponses">Source</a> &nbsp;·&nbsp;
 <a href="https://gunnarguy.me/projects/openresponses/">Deep dive</a> &nbsp;·&nbsp;
 <a href="https://gunndamental.com/openresponses/">Product site</a>
@@ -86,8 +89,8 @@ Everything here is built and shipped solo.
 <h3 align="center"><a href="https://gunnarguy.me/projects/opencone/">OpenCone</a></h3>
 <p align="center"><sub>iPhone &nbsp;·&nbsp; on the App Store since May 2025</sub></p>
 <p>An iOS App that meshes the OpenAI Completions API and the Pinecone API together to form a RAG client for testing multi-index document search, later updated to use the Responses API. The Pinecone iOS client that didn't exist, with on-device PDF and OCR chunking.</p>
+<p align="center"><a href="https://apps.apple.com/app/apple-store/id6744467668?pt=127101782&ct=GitHub_Profile&mt=8"><img src="assets/download-on-the-app-store.svg" alt="Download OpenCone on the App Store" height="36"></a></p>
 <p align="center">
-<a href="https://apps.apple.com/app/apple-store/id6744467668?pt=127101782&ct=GitHub_Profile&mt=8">App Store</a> &nbsp;·&nbsp;
 <a href="https://github.com/Gunnarguy/OpenCone">Source</a> &nbsp;·&nbsp;
 <a href="https://gunnarguy.me/projects/opencone/">Deep dive</a> &nbsp;·&nbsp;
 <a href="https://gunndamental.com/opencone/">Product site</a>
@@ -119,11 +122,11 @@ Native when it matters. Local when it can be. Sources visible when an answer nee
 
 ## Also on GitHub
 
-- [PlaudBlender](https://github.com/Gunnarguy/PlaudBlender) — Self-hosted Plaud recording pipeline and personal knowledge timeline with Python, SQLite, Qdrant, RAG, 3D graphs, MCP tools, and a SwiftUI companion.
-- [OpenCore](https://github.com/Gunnarguy/OpenCore) — An evidence-native runtime for personal intelligence. Bitemporal claims, inspectable beliefs, and receipts for every answer.
-- [USB](https://github.com/Gunnarguy/USB) — Native macOS SwiftUI USB inspector using IOKit and Disk Arbitration for device enumeration, descriptors, power, speed, storage health, and live I/O activity.
-- [Microphone](https://github.com/Gunnarguy/Microphone) — Native SwiftUI microphone testing and profiling suite for iPhone, iPad, Mac, and Apple Vision Pro with spectrum analysis, frequency response, latency, noise, speech clarity, and exportable reports.
-- [WoWCA](https://github.com/Gunnarguy/WoWCA) — Offline-first Classic Era item and spell database for iPhone, built with SwiftUI, GRDB and SQLite FTS5.
+- **PlaudBlender** (source private): Self-hosted Plaud recording pipeline and personal knowledge timeline with Python, SQLite, Qdrant, RAG, 3D graphs, MCP tools, and a SwiftUI companion.
+- [OpenCore](https://github.com/Gunnarguy/OpenCore): An evidence-native runtime for personal intelligence. Bitemporal claims, inspectable beliefs, and receipts for every answer.
+- [USB](https://github.com/Gunnarguy/USB): Native macOS SwiftUI USB inspector using IOKit and Disk Arbitration for device enumeration, descriptors, power, speed, storage health, and live I/O activity.
+- [Microphone](https://github.com/Gunnarguy/Microphone): Native SwiftUI microphone testing and profiling suite for iPhone, iPad, Mac, and Apple Vision Pro with spectrum analysis, frequency response, latency, noise, speech clarity, and exportable reports.
+- [WoWCA](https://github.com/Gunnarguy/WoWCA): Offline-first Classic Era item and spell database for iPhone, built with SwiftUI, GRDB and SQLite FTS5.
 
 ## Where things live
 
