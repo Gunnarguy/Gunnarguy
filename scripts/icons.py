@@ -15,7 +15,6 @@ SRC = {
     "openmanual": f"{G}/OpenManual/apps/ios/OpenManual/Assets.xcassets/AppIcon.appiconset/OpenManual-AppIcon-1024.png",
     "openresponses": f"{G}/OpenResponses/OpenResponses/Resources/Assets/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
     "opencone": f"{G}/OpenCone/OpenCone/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-    "openassistant": f"{G}/OpenAssistant/OpenAssistant/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
 }
 SIZE, SS = 512, 4
 

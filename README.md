@@ -1,7 +1,7 @@
 <a href="https://gunnarguy.me">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" alt="Gunnar Hostetler. AI-native iOS developer. The icons of five apps: OpenIntelligence, OpenManual, OpenResponses, OpenCone, OpenAssistant." width="100%">
+    <img src="assets/banner-light.png" alt="Gunnar Hostetler. AI-native iOS developer. The icons of four apps: OpenIntelligence, OpenManual, OpenResponses, OpenCone." width="100%">
   </picture>
 </a>
 
@@ -72,7 +72,7 @@ Everything here is built and shipped solo.
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <p align="center"><a href="https://gunnarguy.me/projects/openresponses/"><img src="assets/openresponses-icon.png" width="96" height="96" alt="OpenResponses app icon"></a></p>
 <h3 align="center"><a href="https://gunnarguy.me/projects/openresponses/">OpenResponses</a></h3>
 <p align="center"><sub>iPhone, iPad and Mac &nbsp;·&nbsp; on the App Store since January 2026</sub></p>
@@ -84,7 +84,7 @@ Everything here is built and shipped solo.
 <a href="https://gunndamental.com/openresponses/">Product site</a>
 </p>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <p align="center"><a href="https://gunnarguy.me/projects/opencone/"><img src="assets/opencone-icon.png" width="96" height="96" alt="OpenCone app icon"></a></p>
 <h3 align="center"><a href="https://gunnarguy.me/projects/opencone/">OpenCone</a></h3>
 <p align="center"><sub>iPhone &nbsp;·&nbsp; on the App Store since May 2025</sub></p>
@@ -94,17 +94,6 @@ Everything here is built and shipped solo.
 <a href="https://github.com/Gunnarguy/OpenCone">Source</a> &nbsp;·&nbsp;
 <a href="https://gunnarguy.me/projects/opencone/">Deep dive</a> &nbsp;·&nbsp;
 <a href="https://gunndamental.com/opencone/">Product site</a>
-</p>
-</td>
-<td width="33%" valign="top">
-<p align="center"><a href="https://gunnarguy.me/projects/openassistant/"><img src="assets/openassistant-icon.png" width="96" height="96" alt="OpenAssistant app icon"></a></p>
-<h3 align="center"><a href="https://gunnarguy.me/projects/openassistant/">OpenAssistant</a></h3>
-<p align="center"><sub>ARCHIVED &nbsp;·&nbsp; iPhone and iPad &nbsp;·&nbsp; on the App Store from October 2024 to September 2026</sub></p>
-<p>My first shipped iOS App, built around the OpenAI Assistants v2 API. Engineered to handle vector stores, document uploads, active run polling, and strategy-driven local file preprocessing. Where I learned to ship: App Store approved after 30 rejections taught me the reviews. Archived and removed from sale after OpenAI shut down the Assistants API on August 26, 2026.</p>
-<p align="center">
-<a href="https://github.com/Gunnarguy/OpenAssistant">Source</a> &nbsp;·&nbsp;
-<a href="https://gunnarguy.me/projects/openassistant/">Deep dive</a> &nbsp;·&nbsp;
-<a href="https://gunndamental.com/openassistant/">Product site</a>
 </p>
 </td>
 </tr>

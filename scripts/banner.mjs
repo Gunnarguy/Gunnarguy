@@ -17,7 +17,7 @@ const fonts = [
   { name: "Inter", data: await font("@fontsource/inter", "inter-latin-400-normal.woff"), weight: 400, style: "normal" },
 ];
 const ICONS = "/Users/gunnarhostetler/Documents/GitHub/Gunnarguy/assets";
-const slugs = ["openintelligence", "openmanual", "openresponses", "opencone", "openassistant"];
+const slugs = ["openintelligence", "openmanual", "openresponses", "opencone"];
 const icons = await Promise.all(slugs.map(async (s) => `data:image/png;base64,${(await readFile(`${ICONS}/${s}-icon.png`)).toString("base64")}`));
 const h = (type, style, children, extra = {}) => ({ type, props: { style, children, ...extra } });
 const themes = {
@@ -40,7 +40,7 @@ for (const [name, t] of Object.entries(themes)) {
       ]),
     ]),
     h("div", { position: "absolute", right: 72, top: 0, height: 400, display: "flex", alignItems: "center" },
-      h("div", { display: "flex", flexWrap: "wrap", justifyContent: "center", width: 3 * 132 + 2 * 18, gap: 18 }, icons.map((src) => h("img", { width: 132, height: 132, boxShadow: t.shadow, borderRadius: 30 }, undefined, { src, width: 132, height: 132 })))),
+      h("div", { display: "flex", flexWrap: "wrap", justifyContent: "center", width: 2 * 132 + 18, gap: 18 }, icons.map((src) => h("img", { width: 132, height: 132, boxShadow: t.shadow, borderRadius: 30 }, undefined, { src, width: 132, height: 132 })))),
   ]);
   const svg = await satori(tree, { width: 1200, height: 400, fonts });
   const png = new Resvg(svg, { fitTo: { mode: "width", value: 1200 } }).render().asPng();
