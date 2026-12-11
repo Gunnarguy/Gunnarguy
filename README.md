@@ -24,11 +24,9 @@ Everything here is built and shipped solo.
 
 <table>
 <tr>
-<td width="150" align="center" valign="top">
-<a href="https://gunnarguy.me/projects/openintelligence/"><img src="assets/openintelligence-icon.png" width="120" height="120" alt="OpenIntelligence app icon"></a>
-</td>
 <td valign="top">
-<h3><a href="https://gunnarguy.me/projects/openintelligence/">OpenIntelligence</a></h3>
+<a href="https://gunnarguy.me/projects/openintelligence/"><img src="assets/openintelligence-icon.png" width="80" height="80" align="left" alt="OpenIntelligence app icon"></a>
+<h3><a href="https://gunnarguy.me/projects/openintelligence/">OpenIntelligence</a><br clear="left"></h3>
 <p><sub>FLAGSHIP &nbsp;·&nbsp; iPhone, iPad, and Mac &nbsp;·&nbsp; on the App Store since January 2026 &nbsp;·&nbsp; open source</sub></p>
 <p>An open-source private document intelligence app for iPhone, iPad, and Mac. It turns files and media into searchable libraries, answers with inspectable citations, and shows which execution route actually ran. Reading, indexing, retrieval and verification all run on device, every claim is cited and inspectable, and the app abstains when the sources do not support an answer.</p>
 <p>
@@ -56,11 +54,9 @@ Everything here is built and shipped solo.
 &nbsp;
 <table>
 <tr>
-<td width="150" align="center" valign="top">
-<a href="https://gunnarguy.me/projects/openmanual/"><img src="assets/openmanual-icon.png" width="120" height="120" alt="OpenManual app icon"></a>
-</td>
 <td valign="top">
-<h3><a href="https://gunnarguy.me/projects/openmanual/">OpenManual</a></h3>
+<a href="https://gunnarguy.me/projects/openmanual/"><img src="assets/openmanual-icon.png" width="80" height="80" align="left" alt="OpenManual app icon"></a>
+<h3><a href="https://gunnarguy.me/projects/openmanual/">OpenManual</a><br clear="left"></h3>
 <p><sub>iPhone and iPad &nbsp;·&nbsp; on the App Store since September 2026 &nbsp;·&nbsp; source private</sub></p>
 <p>Point your phone at a device, appliance, tool, vehicle, or other documented thing. OpenManual identifies the exact unit, finds the manufacturer documentation that applies to that device and revision, and answers "How do I ___?" using only that document, with page-level citations. No OpenManual backend. No account. No API key. Camera frames and imported PDFs stay on the iPhone.</p>
 <p>
@@ -82,11 +78,9 @@ Everything here is built and shipped solo.
 &nbsp;
 <table>
 <tr>
-<td width="150" align="center" valign="top">
-<a href="https://gunnarguy.me/projects/openresponses/"><img src="assets/openresponses-icon.png" width="120" height="120" alt="OpenResponses app icon"></a>
-</td>
 <td valign="top">
-<h3><a href="https://gunnarguy.me/projects/openresponses/">OpenResponses</a></h3>
+<a href="https://gunnarguy.me/projects/openresponses/"><img src="assets/openresponses-icon.png" width="80" height="80" align="left" alt="OpenResponses app icon"></a>
+<h3><a href="https://gunnarguy.me/projects/openresponses/">OpenResponses</a><br clear="left"></h3>
 <p><sub>iPhone, iPad and Mac &nbsp;·&nbsp; on the App Store since January 2026</sub></p>
 <p>An iPhone, iPad and Mac app built around the OpenAI Responses API.  Native computer use and MCP connectors, passed App Review on the first try.  Version 3.2 adds a switch to turn off the web page previews under answers.  3.1 added GPT-6.2, came to the Mac as a native app, and works outside the chat, with Shortcuts, Siri and the share sheet, and those are OpenResponses Pro, a one-time $4.99 purchase.</p>
 <p>
@@ -109,11 +103,9 @@ Everything here is built and shipped solo.
 &nbsp;
 <table>
 <tr>
-<td width="150" align="center" valign="top">
-<a href="https://gunnarguy.me/projects/opencone/"><img src="assets/opencone-icon.png" width="120" height="120" alt="OpenCone app icon"></a>
-</td>
 <td valign="top">
-<h3><a href="https://gunnarguy.me/projects/opencone/">OpenCone</a></h3>
+<a href="https://gunnarguy.me/projects/opencone/"><img src="assets/opencone-icon.png" width="80" height="80" align="left" alt="OpenCone app icon"></a>
+<h3><a href="https://gunnarguy.me/projects/opencone/">OpenCone</a><br clear="left"></h3>
 <p><sub>iPhone &nbsp;·&nbsp; on the App Store since May 2025</sub></p>
 <p>An iOS App that meshes the OpenAI Completions API and the Pinecone API together to form a RAG client for testing multi-index document search, later updated to use the Responses API. The Pinecone iOS client that didn't exist, with on-device PDF and OCR chunking.</p>
 <p>
