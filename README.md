@@ -82,7 +82,7 @@ Everything here is built and shipped solo.
 <a href="https://gunnarguy.me/projects/openresponses/"><img src="assets/openresponses-icon.png" width="80" height="80" align="left" alt="OpenResponses app icon"></a>
 <h3><a href="https://gunnarguy.me/projects/openresponses/">OpenResponses</a><br clear="left"></h3>
 <p><sub>iPhone, iPad and Mac &nbsp;·&nbsp; on the App Store since January 2026</sub></p>
-<p>An iPhone, iPad and Mac app built around the OpenAI Responses API.  Native computer use and MCP connectors, passed App Review on the first try.  Version 3.2 adds a switch to turn off the web page previews under answers.  3.1 added GPT-6.2, came to the Mac as a native app, and works outside the chat, with Shortcuts, Siri and the share sheet, and those are OpenResponses Pro, a one-time $4.99 purchase.</p>
+<p>An iPhone, iPad and Mac app built around the OpenAI Responses API.  Native computer use and MCP connectors, passed App Review on the first try.  Version 3.3 adds Ask Before Switching Models, so when OpenAI retires a model, you choose what happens to your preset, and it puts GPT-6.3 Astra in the model menu.  3.1 added GPT-6.2, came to the Mac as a native app, and works outside the chat, with Shortcuts, Siri and the share sheet, and those are OpenResponses Pro, a one-time $4.99 purchase that now also shows an estimated cost for each answer.</p>
 <p>
 <a href="https://apps.apple.com/app/apple-store/id6757338355?pt=127101782&ct=GitHub_Profile&mt=8"><img src="assets/download-on-the-app-store.svg" alt="Download OpenResponses on the App Store" height="40"></a>
 </p>
@@ -97,7 +97,7 @@ Everything here is built and shipped solo.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/openresponses-screens-dark.jpg">
-  <img src="assets/openresponses-screens-light.jpg" width="100%" alt="Four screenshots of OpenResponses: a chat answered with web search, Code Interpreter drawing a chart, the Connectors list, and the API Workbench.">
+  <img src="assets/openresponses-screens-light.jpg" width="100%" alt="Four App Store screenshots of OpenResponses: nothing switches without you when a model is retired, search the web from any model, see the exact request, and it writes Python that you run.">
 </picture>
 
 &nbsp;
