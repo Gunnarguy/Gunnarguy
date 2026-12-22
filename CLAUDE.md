@@ -16,7 +16,7 @@ One `README.md` (165 lines), `assets/` (two banners, four app icons, light and d
 App Store badges) and `scripts/`:
 
 - `scripts/icons.py`: makes `assets/<slug>-icon.png` from each app's own 1024 px icon. Run from this root with
-  the sibling app checkouts present: `python3 scripts/icons.py`.
+  the sibling app checkouts present: `python3 scripts/icons.py`. It needs Pillow (`PIL`).
 - `scripts/banner.mjs`: makes the two banners. It needs packages that live in the portfolio checkout, so it runs
   from there; the exact command is in the file's header.
 
