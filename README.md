@@ -28,7 +28,7 @@ Everything here is built and shipped solo.
 <a href="https://gunnarguy.me/projects/openintelligence/"><img src="assets/openintelligence-icon.png" width="80" height="80" align="left" alt="OpenIntelligence app icon"></a>
 <h3><a href="https://gunnarguy.me/projects/openintelligence/">OpenIntelligence</a><br clear="left"></h3>
 <p><sub>FLAGSHIP &nbsp;·&nbsp; iPhone, iPad, and Mac &nbsp;·&nbsp; on the App Store since January 2026 &nbsp;·&nbsp; open source</sub></p>
-<p>An open-source private document intelligence app for iPhone, iPad, and Mac. It turns files and media into searchable libraries, answers with inspectable citations, and shows which execution route actually ran. Reading, indexing, retrieval and verification all run on device, every claim is cited and inspectable, and the app abstains when the sources do not support an answer.</p>
+<p>An open-source app for iPhone, iPad, and Mac that answers questions about your own documents, with citations you can tap. Reading, indexing, search and the checks on an answer all run on the device, and Apple's on-device model writes the answer. On iOS and macOS 27 Apple's Private Cloud Compute can write it too, but only if you allow it, and a Standard answer shows where it ran. When your documents don't hold the answer, the app is built to say so.</p>
 <p>
 <a href="https://apps.apple.com/app/apple-store/id6756559175?pt=127101782&ct=GitHub_Profile&mt=8"><img src="assets/download-on-the-app-store.svg" alt="Download OpenIntelligence on the App Store" height="40"></a>&nbsp;
 <a href="https://apps.apple.com/app/apple-store/id6756559175?platform=mac&pt=127101782&ct=GitHub_Profile&mt=12"><img src="assets/download-on-the-mac-app-store.svg" alt="Download OpenIntelligence on the Mac App Store" height="40"></a>
